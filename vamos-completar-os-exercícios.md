@@ -2,13 +2,11 @@ Welcome to the exercicio-3 wiki!
 
 Já foram resolvidas as 3 primeiras questões, somente faltam 22
 
-5. Quais os nomes das disciplinas do curso de Ciência da Computação.
-6. Quais os nomes dos cursos que possuem no curriculum a disciplina Cálculo Numérico
-7. Quais os nomes das disciplinas que o aluno Marcos João Casanova cursou no 1º semestre de 1998.
-***
-
-8. Quais os nomes de disciplinas que o aluno Ailton Castro foi reprovado.
-9. Quais os nomes de alunos reprovados na disciplina de Cálculo Numérico no 1º semestre de 1998.
+~~5. Quais os nomes das disciplinas do curso de Ciência da Computação.~~
+~~6. Quais os nomes dos cursos que possuem no curriculum a disciplina Cálculo Numérico~~
+~~7. Quais os nomes das disciplinas que o aluno Marcos João Casanova cursou no 1º semestre de 1998.~~
+~~8. Quais os nomes de disciplinas que o aluno Ailton Castro foi reprovado.~~
+~~9. Quais os nomes de alunos reprovados na disciplina de Cálculo Numérico no 1º semestre de 1998.~~
 10. Quais os nomes das disciplinas ministradas pelo prof. Ramon Travanti.
 11. Quais os nomes professores que já ministraram aula de Banco de Dados.
 12. Qual a maior e a menor nota na disciplina de Cálculo Numérico no 1º semestre de 1998.
