@@ -1,6 +1,6 @@
 Welcome to the exercicio-3 wiki!
 
-Já foram resolvidas as 5 primeiras questões, somente faltam 22
+Já foram resolvidas as 5 primeiras questões, somente faltam 20
 ***
 ~~5. Quais os nomes das disciplinas do curso de Ciência da Computação.~~
 ~~6. Quais os nomes dos cursos que possuem no curriculum a disciplina Cálculo Numérico~~
