@@ -8,11 +8,12 @@ Já foram resolvidas as 5 primeiras questões, somente faltam 20
 ~~8. Quais os nomes de disciplinas que o aluno Ailton Castro foi reprovado.~~
 ~~9. Quais os nomes de alunos reprovados na disciplina de Cálculo Numérico no 1º semestre de 1998.~~
 ***
-10. Quais os nomes das disciplinas ministradas pelo prof. Ramon Travanti.
+~~10. Quais os nomes das disciplinas ministradas pelo prof. Ramon Travanti.
 11. Quais os nomes professores que já ministraram aula de Banco de Dados.
 12. Qual a maior e a menor nota na disciplina de Cálculo Numérico no 1º semestre de 1998.
 13. Qual o nome do aluno e nota que obteve maior nota na disciplina de Engenharia de Software no 1º
-semestre de 1998.
+semestre de 1998.~~
+***
 14. Quais nomes de alunos, nome de disciplina e nome de professores que cursaram o 1º semestre de
 1998 em ordem de aluno.
 15. Quais nomes de alunos, nome de disciplina e notas do 1º semestre de 1998 no curso de Ciência da
