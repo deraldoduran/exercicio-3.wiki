@@ -1,6 +1,7 @@
 Welcome to the exercicio-3 wiki!
 
-Já foram resolvidas as 9 primeiras questões, somente faltam 17
+Já foram resolvidas as 15 primeiras questões, somente faltam 10
+---
 ***
 ~~5. Quais os nomes das disciplinas do curso de Ciência da Computação.~~
 ***
